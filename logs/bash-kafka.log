@@ -1,0 +1,138 @@
+2025-10-05T02:11:40Z swordfish [INFO] This is an info message
+2025-10-05T02:11:40Z swordfish [ERROR] This is an error message
+2025-10-05T02:24:40Z swordfish [INFO] This is an info message
+2025-10-05T02:24:40Z swordfish [ERROR] This is an error message
+2025-10-05T02:36:16Z swordfish [INFO] This is an info message
+2025-10-05T02:36:16Z swordfish [ERROR] This is an error message
+2025-10-05T02:36:17Z swordfish [INFO] Created topic 'unit-test-topic' at /home/swordfish/PROJECTS/EveryThing0and1/fileserverwithbash/bash-kafka/topics/unit-test-topic
+2025-10-05T02:36:27Z swordfish [INFO] This is an info message
+2025-10-05T02:36:27Z swordfish [ERROR] This is an error message
+2025-10-05T02:36:27Z swordfish [WARN] Topic 'unit-test-topic' already exists.
+2025-10-05T03:27:41Z swordfish [INFO] starting broker broker-1 (ID: 1)
+2025-10-05T03:27:41Z swordfish [INFO] Broker PID 21819 saved to ./meta/broker.pid
+2025-10-05T03:28:03Z swordfish [INFO] starting broker broker-1 (ID: 1)
+2025-10-05T03:28:03Z swordfish [INFO] Broker PID 22015 saved to ./meta/broker.pid
+2025-10-05T03:28:10Z swordfish [INFO] starting broker broker-1 (ID: 1)
+2025-10-05T03:28:10Z swordfish [INFO] Broker PID 22078 saved to ./meta/broker.pid
+2025-10-05T03:28:20Z swordfish [INFO] BROKER shutting down
+2025-10-05T03:28:20Z swordfish [INFO] BROKER shutting down
+2025-10-05T04:22:41Z swordfish [INFO] starting broker broker-1 (ID: 1)
+2025-10-05T04:22:41Z swordfish [INFO] Broker PID 31597 saved to ./meta/broker.pid
+2025-10-05T04:23:36Z swordfish [INFO] starting broker broker-1 (ID: 1)
+2025-10-05T04:23:36Z swordfish [INFO] Broker PID 31854 saved to ./meta/broker.pid
+2025-10-05T04:23:37Z swordfish [INFO] BROKER shutting down
+2025-10-05T04:23:49Z swordfish [INFO] starting broker broker-1 (ID: 1)
+2025-10-05T04:23:49Z swordfish [INFO] Broker PID 31978 saved to ./meta/broker.pid
+2025-10-05T04:23:50Z swordfish [INFO] sent message to broker: topic=test-topic msg=Hello World
+2025-10-05T04:23:50Z swordfish [INFO] BROKER shutting down
+2025-10-05T04:26:48Z swordfish [INFO] starting broker broker-1 (ID: 1)
+2025-10-05T04:26:48Z swordfish [INFO] Broker PID 32919 saved to ./meta/broker.pid
+2025-10-05T04:27:17Z swordfish [INFO] BROKER shutting down
+2025-10-05T04:27:17Z swordfish [INFO] BROKER shutting down
+2025-10-05T04:27:21Z swordfish [INFO] starting broker broker-1 (ID: 1)
+2025-10-05T04:27:21Z swordfish [INFO] Broker PID 33095 saved to ./meta/broker.pid
+2025-10-05T04:27:45Z swordfish [INFO] sent message to broker: topic=orders msg=item: laptop, qty: 1
+2025-10-05T04:27:45Z swordfish [INFO] BROKER shutting down
+2025-10-05T04:28:50Z swordfish [INFO] Listing topics...
+2025-10-05T04:42:46Z swordfish [INFO] Listing topics in /home/swordfish/PROJECTS/EveryThing0and1/fileserverwithbash/bash-kafka/topics
+2025-10-05T04:43:09Z swordfish [INFO] Listing topics in /home/swordfish/PROJECTS/EveryThing0and1/fileserverwithbash/bash-kafka/topics
+2025-10-05T04:46:50Z swordfish [ERROR] Topic not found: users
+2025-10-05T04:47:36Z swordfish [INFO] starting broker broker-1 (ID: 1)
+2025-10-05T04:47:36Z swordfish [INFO] Broker PID 37158 saved to ./meta/broker.pid
+2025-10-05T04:48:16Z swordfish [INFO] sent message to broker: topic=test-topic msg=Hello World
+2025-10-05T04:48:16Z swordfish [INFO] BROKER shutting down
+2025-10-05T04:48:28Z swordfish [ERROR] Topic not found: test-topic
+2025-10-05T04:50:26Z swordfish [INFO] starting broker broker-1 (ID: 1)
+2025-10-05T04:50:26Z swordfish [INFO] Broker PID 37982 saved to ./meta/broker.pid
+2025-10-05T04:50:38Z swordfish [INFO] sent message to broker: topic=topic msg=hello-world
+2025-10-05T04:50:38Z swordfish [INFO] BROKER shutting down
+2025-10-05T04:52:51Z swordfish [INFO] starting broker broker-1 (ID: 1)
+2025-10-05T04:52:51Z swordfish [INFO] Broker PID 38506 saved to ./meta/broker.pid
+2025-10-05T04:52:54Z swordfish [INFO] sent message to broker: topic=topic msg=hello-world
+2025-10-05T04:52:54Z swordfish [INFO] Appended message to [topic]:  hello-world
+2025-10-05T04:53:03Z swordfish [INFO] Listing topics in /home/swordfish/PROJECTS/EveryThing0and1/fileserverwithbash/bash-kafka/topics
+2025-10-05T04:55:33Z swordfish [INFO] Consumer [default] read message #1 from topic
+2025-10-05T04:55:46Z swordfish [INFO] starting broker broker-1 (ID: 1)
+2025-10-05T04:55:46Z swordfish [INFO] Broker PID 39357 saved to ./meta/broker.pid
+2025-10-05T04:55:47Z swordfish [INFO] sent message to broker: topic=test-topic msg=Hello World
+2025-10-05T04:55:47Z swordfish [INFO] Appended message to [test-topic]:  Hello World
+2025-10-05T04:55:47Z swordfish [INFO] sent message to broker: topic=test-topic msg=Second Message
+2025-10-05T04:55:47Z swordfish [INFO] Appended message to [test-topic]:  Second Message
+2025-10-05T04:55:48Z swordfish [INFO] BROKER shutting down
+2025-10-05T04:55:48Z swordfish [INFO] BROKER shutting down
+2025-10-05T04:55:48Z swordfish [INFO] BROKER shutting down
+2025-10-05T04:55:48Z swordfish [INFO] BROKER shutting down
+2025-10-05T04:55:48Z swordfish [INFO] This is an info message
+2025-10-05T04:55:48Z swordfish [ERROR] This is an error message
+2025-10-05T04:55:48Z swordfish [INFO] Created topic 'unit-test-topic' at /home/swordfish/PROJECTS/EveryThing0and1/fileserverwithbash/bash-kafka/topics/unit-test-topic
+2025-10-05T04:56:54Z swordfish [INFO] starting broker broker-1 (ID: 1)
+2025-10-05T04:56:54Z swordfish [INFO] Broker PID 39751 saved to ./meta/broker.pid
+2025-10-05T04:56:55Z swordfish [INFO] sent message to broker: topic=test-topic msg=Hello World
+2025-10-05T04:56:55Z swordfish [INFO] Appended message to [test-topic]:  Hello World
+2025-10-05T04:56:55Z swordfish [INFO] sent message to broker: topic=test-topic msg=Second Message
+2025-10-05T04:56:55Z swordfish [INFO] Appended message to [test-topic]:  Second Message
+2025-10-05T04:56:56Z swordfish [INFO] Consumer [integration-consumer] read message #1 from test-topic
+2025-10-05T04:56:56Z swordfish [INFO] Consumer [integration-consumer] read message #2 from test-topic
+2025-10-05T04:56:56Z swordfish [INFO] BROKER shutting down
+2025-10-05T04:56:56Z swordfish [INFO] BROKER shutting down
+2025-10-05T04:56:56Z swordfish [INFO] This is an info message
+2025-10-05T04:56:56Z swordfish [ERROR] This is an error message
+2025-10-05T04:56:56Z swordfish [INFO] Created topic 'unit-test-topic' at /home/swordfish/PROJECTS/EveryThing0and1/fileserverwithbash/bash-kafka/topics/unit-test-topic
+2025-10-05T04:57:04Z swordfish [INFO] starting broker broker-1 (ID: 1)
+2025-10-05T04:57:04Z swordfish [INFO] Broker PID 39953 saved to ./meta/broker.pid
+2025-10-05T04:57:05Z swordfish [INFO] sent message to broker: topic=test-topic msg=Hello World
+2025-10-05T04:57:05Z swordfish [INFO] Appended message to [test-topic]:  Hello World
+2025-10-05T04:57:05Z swordfish [INFO] sent message to broker: topic=test-topic msg=Second Message
+2025-10-05T04:57:05Z swordfish [INFO] Appended message to [test-topic]:  Second Message
+2025-10-05T04:57:06Z swordfish [INFO] Consumer [integration-consumer] read message #1 from test-topic
+2025-10-05T04:57:06Z swordfish [INFO] Consumer [integration-consumer] read message #2 from test-topic
+2025-10-05T04:57:06Z swordfish [INFO] BROKER shutting down
+2025-10-05T04:57:06Z swordfish [INFO] BROKER shutting down
+2025-10-05T04:57:06Z swordfish [INFO] This is an info message
+2025-10-05T04:57:06Z swordfish [ERROR] This is an error message
+2025-10-05T04:57:06Z swordfish [INFO] Created topic 'unit-test-topic' at /home/swordfish/PROJECTS/EveryThing0and1/fileserverwithbash/bash-kafka/topics/unit-test-topic
+2025-10-05T05:02:56Z swordfish [INFO] starting broker broker-1 (ID: 1)
+2025-10-05T05:02:56Z swordfish [INFO] Broker PID 41134 saved to ./meta/broker.pid
+2025-10-05T05:03:07Z swordfish [INFO] sent message to broker: topic=topic msg=hello-world
+2025-10-05T05:03:07Z swordfish [INFO] Appended message to [topic]:  hello-world
+2025-10-05T05:03:12Z swordfish [INFO] sent message to broker: topic=topic1 msg=hello-world
+2025-10-05T05:03:12Z swordfish [INFO] Appended message to [topic1]:  hello-world
+2025-10-05T05:03:15Z swordfish [INFO] Consumer [default] read message #1 from topic
+2025-10-05T05:03:31Z swordfish [INFO] Listing topics in /home/swordfish/PROJECTS/EveryThing0and1/fileserverwithbash/bash-kafka/topics
+2025-10-05T05:04:36Z swordfish [INFO] Listing topics in /home/swordfish/PROJECTS/EveryThing0and1/fileserverwithbash/bash-kafka/topics
+2025-10-05T05:04:40Z swordfish [INFO] sent message to broker: topic=topic msg=hello-world
+2025-10-05T05:04:40Z swordfish [INFO] Appended message to [topic]:  hello-world
+2025-10-05T05:05:15Z swordfish [INFO] starting broker broker-1 (ID: 1)
+2025-10-05T05:05:15Z swordfish [INFO] Broker PID 41944 saved to ./meta/broker.pid
+2025-10-05T05:05:16Z swordfish [INFO] sent message to broker: topic=test-topic msg=Hello World
+2025-10-05T05:05:16Z swordfish [INFO] Appended message to [test-topic]:  Hello World
+2025-10-05T05:05:16Z swordfish [INFO] sent message to broker: topic=test-topic msg=Second Message
+2025-10-05T05:05:16Z swordfish [INFO] Appended message to [test-topic]:  Second Message
+2025-10-05T05:05:17Z swordfish [INFO] Consumer [integration-consumer] read message #1 from test-topic
+2025-10-05T05:05:17Z swordfish [INFO] Consumer [integration-consumer] read message #2 from test-topic
+2025-10-05T05:05:17Z swordfish [INFO] BROKER shutting down
+2025-10-05T05:05:17Z swordfish [INFO] BROKER shutting down
+2025-10-05T05:05:17Z swordfish [INFO] This is an info message
+2025-10-05T05:05:17Z swordfish [ERROR] This is an error message
+2025-10-05T05:05:17Z swordfish [INFO] Created topic 'unit-test-topic' at /home/swordfish/PROJECTS/EveryThing0and1/fileserverwithbash/bash-kafka/topics/unit-test-topic
+2025-10-05T05:08:47Z swordfish [INFO] starting broker broker-1 (ID: 1)
+2025-10-05T05:08:47Z swordfish [INFO] Broker PID 42865 saved to ./meta/broker.pid
+2025-10-05T05:08:50Z swordfish [INFO] sent message to broker: topic=test-topic msg=Hello World
+2025-10-05T05:08:50Z swordfish [INFO] Appended message to [test-topic]:  Hello World
+2025-10-05T05:08:50Z swordfish [INFO] sent message to broker: topic=test-topic msg=Second Message
+2025-10-05T05:08:50Z swordfish [INFO] Appended message to [test-topic]:  Second Message
+2025-10-05T05:08:51Z swordfish [INFO] Consumer [integration-consumer] read message #1 from test-topic
+2025-10-05T05:08:51Z swordfish [INFO] Consumer [integration-consumer] read message #2 from test-topic
+2025-10-05T05:08:51Z swordfish [INFO] BROKER shutting down
+2025-10-05T05:08:51Z swordfish [INFO] BROKER shutting down
+2025-10-05T05:08:51Z swordfish [INFO] This is an info message
+2025-10-05T05:08:51Z swordfish [ERROR] This is an error message
+2025-10-05T05:08:51Z swordfish [INFO] Created topic 'unit-test-topic' at /home/swordfish/PROJECTS/EveryThing0and1/fileserverwithbash/bash-kafka/topics/unit-test-topic
+2025-10-05T05:09:32Z swordfish [INFO] starting broker broker-1 (ID: 1)
+2025-10-05T05:09:32Z swordfish [INFO] Broker PID 43171 saved to ./meta/broker.pid
+2025-10-05T05:09:55Z swordfish [INFO] sent message to broker: topic=demo msg=First message
+2025-10-05T05:09:55Z swordfish [INFO] Appended message to [demo]:  First message
+2025-10-05T05:10:10Z swordfish [INFO] sent message to broker: topic=demo msg=Second message
+2025-10-05T05:10:10Z swordfish [INFO] Appended message to [demo]:  Second message
+2025-10-05T05:10:15Z swordfish [INFO] Consumer [my-consumer] read message #1 from demo
+2025-10-05T05:10:15Z swordfish [INFO] Consumer [my-consumer] read message #2 from demo
